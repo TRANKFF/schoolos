@@ -1,0 +1,9 @@
+{
+  "name": "SchoolOS",
+  "short_name": "SchoolOS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090b0c",
+  "theme_color": "#0b0d0e",
+  "description": "Твоё расписание уроков"
+}
